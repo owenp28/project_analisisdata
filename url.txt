@@ -1,0 +1,27 @@
+# URL Streamlit Cloud (Dashboard)
+https://dashboard-kualitasudara.streamlit.app/
+
+# Langkah Deploy Streamlit Cloud (Step-by-Step)
+1. Push project ke GitHub:
+   git add .
+   git commit -m "Dashboard final"
+   git push origin main
+
+2. Buka halaman deploy:
+   https://share.streamlit.io/
+
+3. Login menggunakan akun GitHub.
+
+4. Klik tombol: "New app".
+
+5. Isi konfigurasi aplikasi berdasarkan github :
+   - Link github: https://github.com/owenp28/project_analisisdata
+   - Repository: owenp28/project_analisisdata
+   - Branch: main
+   - Main file path: dashboard/dashboard.py
+
+6. Klik "Deploy" untuk menjalankan aplikasi.
+
+7. Setelah proses selesai, Streamlit akan menampilkan URL aplikasi
+   dengan format:
+   https://dashboard-kualitasudara.streamlit.app/
